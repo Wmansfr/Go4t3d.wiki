@@ -8,3 +8,6 @@ Featured
 
 [FNAF 3](https://genarcy.github.io/Pages/games/fnaf2/)
 
+[Retro Bowl](https://genarcy.github.io/Pages/games/retrobowl/)
+
+[Subway Surfers](https://genarcy.github.io/Pages/games/Subway-Surfers/)
