@@ -10,3 +10,10 @@
 
 [BreakLock](https://genarcy.github.io/Pages/games/breaklock/)
 
+[Boxing Physics](https://genarcy.github.io/Pages/games/boxing-physics/index.html)
+
+[Bypasser](https://genarcy.github.io/Pages/games/bypasser/)
+
+[Breakout](https://genarcy.github.io/Pages/games/breakout/)
+
+[Basketball Stars](https://genarcy.github.io/Pages/games/basketball-stars/)
